@@ -1,27 +1,57 @@
-# KendoStore
+# Unit Testing in Angular: Modern Testing with Vitest
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.6.
+This source code is related to Unit Testing in Angular: Modern Testing with Vitest blog post.
 
-## Development server
+[https://www.telerik.com/blogs/author/dany-paredes](https://www.telerik.com/blogs/author/dany-paredes)
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+# Kendo Store
 
-## Code scaffolding
+A sample Angular application demonstrating modern unit testing practices.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Features
 
-## Build
+- Angular 19+ with standalone components
+- Product listing using a public API
+- Example of dependency injection and HTTP services
+- Unit tests with Jasmine and Angular TestBed
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Getting Started
 
-## Running unit tests
+### Prerequisites
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- Node.js (v18+ recommended)
+- npm
 
-## Running end-to-end tests
+### Installation
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+```sh
+npm install
+```
 
-## Further help
+### Running the Application
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```sh
+npm start
+```
+Visit [http://localhost:4200](http://localhost:4200) in your browser.
+
+### Running Tests
+
+```sh
+npm test
+```
+
+## Project Structure
+
+- `src/app/` – Main application code
+  - `services/` – Product service and tests
+  - `tests/` – Mock data for testing
+- `src/assets/` – Static assets
+
+## Related Blog Post
+
+Read the full article: [Unit Testing in Angular: Modern Testing with Vitest](https://www.telerik.com/blogs/author/dany-paredes)
+
+---
+
+© 2024 Dany Paredes
